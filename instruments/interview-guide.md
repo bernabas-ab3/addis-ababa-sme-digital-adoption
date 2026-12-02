@@ -108,6 +108,9 @@ Read aloud, adapting naturally:
 - Which digital tool, if any, is most useful for your business, and why?
 - What would need to change for you to use digital tools more?
 - **If you could change one thing about how your business currently uses digital technology, what would it be and why?**
+**Optional probes:**
+- What benefits have you experienced?
+- What problems have you faced?
 
 ## 12. Wrap-Up (1 min)
 - Is there anything important about digital tools in your business that we didn't ask?
