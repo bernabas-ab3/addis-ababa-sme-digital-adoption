@@ -22,3 +22,19 @@
   - **Specific 1:** Identify the level and pattern of adoption across the three tool categories in those areas.
   - **Specific 2:** Examine the association between adoption and the six factors.
 - **Methodology:** Mixed-methods approach with a cross-sectional survey (rating items plus why/how questions) and short in-person interviews; quantitative analysis via descriptive statistics (frequencies, percentages, averages) and qualitative analysis via thematic analysis.
+
+## Conceptual and Literature Alignment
+
+The proposal treats adoption as the business's current use of one or more of the three digital-tool categories, while the six factors below are the explanatory variables examined in the survey and interviews. The literature synthesis in `literature/literature-synthesis.md` provides the background for this alignment.
+
+| Project construct | Operational focus in this study | Main literature connection |
+|---|---|---|
+| Digital-tool adoption | Current use and frequency of digital payments, business social media, and digital accounting/record-keeping | Technology Acceptance Model; TOE and diffusion perspectives |
+| Perceived usefulness | Whether a tool saves time, improves service, increases reach, or improves record accuracy | Davis (1989) |
+| Affordability | Device, data, transaction-fee, subscription, and setup costs | TOE cost/environment conditions; SME adoption research |
+| Digital skills | Confidence and ability of owners and staff to use the tools | TOE organizational readiness; UTAUT facilitating conditions |
+| Infrastructure reliability | Dependability of electricity, mobile networks, and internet access | TOE environmental conditions |
+| Security concerns | Fraud, fake payment confirmations, privacy, and trust concerns | Technology acceptance and digital-payment adoption research |
+| Technical support | Access to training, providers, banks, agents, or informal help | UTAUT facilitating conditions; TOE organizational support |
+
+The survey measures these constructs with Likert-scale items and adoption questions. The interview guide explores the same constructs through open-ended prompts, using the codes `PU`, `AF`, `DS`, `IR`, `SC`, and `TS` so that qualitative themes can be compared with the survey results. These constructs describe associations; the cross-sectional design does not establish causation.
