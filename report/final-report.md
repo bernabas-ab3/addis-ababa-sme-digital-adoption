@@ -1,14 +1,14 @@
-# [Report Title: Digital Tool Adoption among Small Businesses in Addis Ababa]
+# Factors Associated with Digital Technology Adoption Among Small Businesses in Selected Areas of Addis Ababa, Ethiopia
 
-<!-- Budget: 10 A4 pages total. See report/README.md. Delete all guidance comments before submission. -->
+<!-- Page limit: 10 A4 pages excluding references and appendices. Delete all guidance comments before submission. -->
 
 ---
 
 ## Title Page  <!-- ~0.5 page -->
 
-**Title:** _[final title]_
-**Course:** _[course name/code]_
-**Instructor:** _[name]_
+**Title:** Factors Associated with Digital Technology Adoption Among Small Businesses in Selected Areas of Addis Ababa, Ethiopia
+**Course:** INSY-3061
+**Instructor:** Dr. Ermias Abebe
 **Institution:** _[university/department]_
 **Date:** December 2026
 
@@ -44,7 +44,6 @@ _[What is not well understood about adoption among small businesses.]_
 _[Copy from the approved proposal.]_
 - RQ1: _[ ]_
 - RQ2: _[ ]_
-- RQ3: _[ ]_
 - Objectives: _[ ]_
 
 ### 1.4 Scope and Significance
