@@ -2,11 +2,27 @@
 
 **Topic:** Digital Technology Adoption Among Small Businesses in Addis Ababa
 
-We are students conducting a study on how small businesses in Addis Ababa use digital tools (digital payments, business social media, and digital record-keeping) and what factors affect their use. Your responses are anonymous and will only be used for our academic research. Please mark (`[x]`) the option that applies to you or write your answer in the space provided.
+Please mark (`[x]`) the option that applies to you or write your answer in the space provided.
 
 ---
 
-## Section A: Respondent and Business Profile
+## Section A: Consent Information
+
+We are university students conducting an academic study on how small businesses in Addis Ababa use digital tools (digital payments, business social media, and digital record-keeping) and what factors affect their use.
+
+- **Purpose:** This study aims to understand how small businesses in Addis Ababa adopt digital tools, the benefits they experience, and the challenges they face.
+- **Voluntary Participation:** Your participation in this survey is completely voluntary. You may choose whether or not to take part.
+- **Anonymity and Confidentiality:** Your responses are anonymous. We will not collect your name or your business name, and your answers will be kept confidential and used only for academic research.
+
+**Consent:**
+I have read (or had read to me) and understood the information above, and I voluntarily agree to participate in this survey.
+
+- [ ] Yes, I consent to participate in this survey
+- [ ] No, I do not consent *(Please stop here and do not complete the questionnaire)*
+
+---
+
+## Section B: Respondent and Business Profile
 
 **1. What is your role in this business?**
 - [ ] Owner
@@ -66,11 +82,11 @@ We are students conducting a study on how small businesses in Addis Ababa use di
 
 ---
 
-## Section B: Adoption of Digital Tools
+## Section C: Adoption of Digital Tools
 
 Please indicate whether your business uses the following three categories of digital tools and how often you use them.
 
-### Part B1: Digital Payment Services (e.g., Telebirr, CBE Birr / CBE Mobile, Mobile Banking)
+### Part C1: Digital Payment Services (e.g., Telebirr, CBE Birr / CBE Mobile, Mobile Banking)
 
 **9. Does your business currently accept or use digital payment services?**
 - [ ] Yes, regularly
@@ -90,7 +106,7 @@ Please indicate whether your business uses the following three categories of dig
 - [ ] 51%–75%
 - [ ] More than 75%
 
-### Part B2: Business Social Media (e.g., Telegram, TikTok, Facebook, Instagram)
+### Part C2: Business Social Media (e.g., Telegram, TikTok, Facebook, Instagram)
 
 **12. Does your business use social media to promote products, post updates, or talk to customers?**
 - [ ] Yes, regularly
@@ -111,7 +127,7 @@ Please indicate whether your business uses the following three categories of dig
 - [ ] Answering customer questions
 - [ ] Running paid advertisements
 
-### Part B3: Digital Accounting and Record-Keeping (e.g., Excel, Bookkeeping Apps, POS Software)
+### Part C3: Digital Accounting and Record-Keeping (e.g., Excel, Bookkeeping Apps, POS Software)
 
 **15. How do you currently record your daily sales, expenses, and inventory?**
 - [ ] Paper notebook only
@@ -136,7 +152,7 @@ Please indicate whether your business uses the following three categories of dig
 
 ---
 
-## Section C: Factors Associated with Digital Technology Adoption
+## Section D: Factors Associated with Digital Technology Adoption
 
 Please indicate how much you agree or disagree with each statement below by marking one number per row.
 
@@ -195,7 +211,7 @@ Please indicate how much you agree or disagree with each statement below by mark
 
 ---
 
-## Section D: Open-Ended Questions (Why and How)
+## Section E: Open-Ended Questions (Why and How)
 
 Please share your thoughts briefly in your own words. Your answers here will help us understand the real reasons behind your choices.
 
